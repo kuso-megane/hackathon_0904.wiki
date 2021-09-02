@@ -31,3 +31,14 @@ json: {page: xx}
 json: {questions: {...}}
 
 ページに応じた質問だけ
+
+### 質問詳細
+#### API IN
+json: {question_id: xx}
+
+#### API OUT
+json: {questions[id=question_id]: {...}, answers[question_id=question_id]: {...}}
+
+answersがない場合は空のリスト
+
+### 

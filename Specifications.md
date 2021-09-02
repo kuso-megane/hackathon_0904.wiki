@@ -24,72 +24,72 @@
 ページ切り替え
 
 #### API IN
-{page: int}
+- {page: int}
 
 #### API OUT
-{currentuser: {...}, questions: {...}}
+- {currentuser: {...}, questions: {...}}
 
 ページに応じた質問だけ
 
 ### 質問詳細
 #### API IN
-{question_id: int}
+- {question_id: int}
 
 #### API OUT
-{currentuser: {...}, questions[id=question_id]: {...}, answers[question_id=question_id]: {...}}
+- {currentuser: {...}, questions[id=question_id]: {...}, answers[question_id=question_id]: {...}}
 
 answersがない場合は空のリスト
 
 ### 質問編集
 #### API IN
-{question_id: int}
+- {question_id: int}
 
 #### API OUT
-{currentuser: {...}, questions[id=question_id]: {...}, is_answered: bool}
+- {currentuser: {...}, questions[id=question_id]: {...}, is_answered: bool}
 
 ### 質問POSTする場所
 #### API IN
-{question: {...}}
+- {question: {...}}
 
 id がnullのとき新規作成、そうでないときidの質問編集
 
 #### API OUT
-{currentuser: {...}, is_successful: bool, error: string}
+- {currentuser: {...}, is_successful: bool, error: string}
 
 ### 解答編集
 #### API IN
-{answer_id: int}
+- {answer_id: int}
 
 #### API OUT
-{currentuser: {...}, questions[id=question_id]: {...}, answers[id=answer_id]: {...}}
+- {currentuser: {...}, questions[id=question_id]: {...}, answers[id=answer_id]: {...}}
 
 ### 解答POSTする場所
 #### API IN
-{answers: {...}}
+- {answers: {...}}
 
 id がnullのとき新規作成、そうでないときidの解答編集
 
 #### API OUT
-{currentuser: {...}, is_successful: bool, error: string}
+- {currentuser: {...}, is_successful: bool, error: string}
 
 ### マイページ
 #### API IN
-無
+- 無
 
 #### API OUT
-{currentuser: {...}, questions[user_id=id]: {...}, answers[user_id=id]: {...}}
+- {currentuser: {...}, questions[user_id=id]: {...}, answers[user_id=id]: {...}}
 
 ### ログイン
 #### API IN
-{name: string, pass: string}
+- {name: string, pass: string}
 
 #### API OUT
-{currentuser: {...}, is_successful: bool, error: string}
+- {currentuser: {...}, is_successful: bool, error: string}
 
 ### 登録
 #### API IN
-{name: string, pass: string}
+- {name: string, pass: string}
 
 #### API OUT
-{currentuser: {...}, is_successful: bool, error: string}
+- {currentuser: {...}, is_successful: bool, error: string}
 

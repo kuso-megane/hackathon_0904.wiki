@@ -1,12 +1,12 @@
 ## ページ構成
 - ./ トップページ
-  - ./questions/page/xx: 質問一覧
-    - ./questions/id: 質問詳細 (解答作成もここから)
-    - ./questions/id:/edit 質問編集
+  - ./questions/page/:xx 質問一覧
+    - ./questions/:id 質問詳細 (解答作成もここから)
+    - ./questions/:id/edit 質問編集
     - ./questions/create 質問作成 (Login)
     - ./questions/post 質問作成・編集時にPOSTを投げる場所
   - ./answers 解答
-    - ./answers/id:/edit 解答編集
+    - ./answers/:id/edit 解答編集
     - ./answers/post 解答作成時にPOSTを投げる場所
   - ./mypage マイページ
   - ./login ログイン

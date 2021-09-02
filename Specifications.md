@@ -1,13 +1,12 @@
 ## ページ構成
 - ./ トップページ
   - ./questions/page/xx: 質問一覧
-    - ./questions/id: 質問詳細
+    - ./questions/id: 質問詳細 (解答作成もここから)
     - ./questions/id:/edit 質問編集
     - ./questions/create 質問作成 (Login)
-    - ./questions/post 質問作成時にPOSTを投げる場所
+    - ./questions/post 質問作成・編集時にPOSTを投げる場所
   - ./answers 解答
     - ./answers/id:/edit 解答編集
-    - ./answers/create 解答作成 (Login)
     - ./answers/post 解答作成時にPOSTを投げる場所
   - ./mypage マイページ
   - ./login ログイン
@@ -25,7 +24,7 @@
 ページ切り替え
 
 #### API IN
-json: {page: xx}
+json: {page: int}
 
 #### API OUT
 json: {questions: {...}}
@@ -34,11 +33,42 @@ json: {questions: {...}}
 
 ### 質問詳細
 #### API IN
-json: {question_id: xx}
+json: {question_id: int}
 
 #### API OUT
 json: {questions[id=question_id]: {...}, answers[question_id=question_id]: {...}}
 
 answersがない場合は空のリスト
 
-### 
+### 質問編集
+#### API IN
+json: {question_id: int}
+
+#### API OUT
+json: {questions[id=question_id]: {...}, is_answered: bool}
+
+### 質問POSTする場所
+#### API IN
+json: {question: {...}}
+
+id がnullのとき新規作成、そうでないときidの質問編集
+
+#### API OUT
+json: {is_successful: bool}
+
+### 解答編集
+#### API IN
+json: {answer_id: int}
+
+#### API OUT
+json: {questions[id=question_id]: {...}, answers[id=answer_id]: {...}}
+
+### 解答POSTする場所
+#### API IN
+json: {answers: {...}}
+
+id がnullのとき新規作成、そうでないときidの解答編集
+
+#### API OUT
+json: {is_successful: bool}
+

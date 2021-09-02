@@ -1,6 +1,6 @@
 ## ページ構成
-- ./ トップページ（質問一覧）
-  - ./questions 質問
+- ./ トップページ
+  - ./questions/page/xx: 質問一覧
     - ./questions/id: 質問詳細
     - ./questions/id:/edit 質問編集
     - ./questions/create 質問作成 (Login)
@@ -13,3 +13,21 @@
   - ./login ログイン
   - ./signup 登録
 
+## DB
+- [users] id, name, pass(hash)
+  - [questions] id, title, content, lang, code, user_id, created_at, modified_at, is_deleted
+    - [answers] id, title, content, lang, code, user_id, question_id, created_at, modified_at, is_deleted
+
+## 各ページ
+### 問題一覧
+作成日でソートして表示
+
+ページ切り替え
+
+#### API IN
+json: {page: xx}
+
+#### API OUT
+json: {questions: {...}}
+
+ページに応じた質問だけ

@@ -27,7 +27,7 @@
 - {page: int}
 
 #### API OUT
-- {currentuser: {...}, questions: {...}}
+- {questions: {...}}
 
 ページに応じた質問だけ
 
@@ -36,7 +36,7 @@
 - {question_id: int}
 
 #### API OUT
-- {currentuser: {...}, questions[id=question_id]: {...}, answers[question_id=question_id]: {...}}
+- {questions[id=question_id]: {...}, answers[question_id=question_id]: {...}}
 
 answersがない場合は空のリスト
 
@@ -45,7 +45,7 @@ answersがない場合は空のリスト
 - {question_id: int}
 
 #### API OUT
-- {currentuser: {...}, questions[id=question_id]: {...}, is_answered: bool}
+- {questions[id=question_id]: {...}, is_answered: bool}
 
 ### 質問POSTする場所
 #### API IN
@@ -54,14 +54,14 @@ answersがない場合は空のリスト
 id がnullのとき新規作成、そうでないときidの質問編集
 
 #### API OUT
-- {currentuser: {...}, is_successful: bool, error: string}
+- {is_successful: bool, error: string}
 
 ### 解答編集
 #### API IN
 - {answer_id: int}
 
 #### API OUT
-- {currentuser: {...}, questions[id=question_id]: {...}, answers[id=answer_id]: {...}}
+- {questions[id=question_id]: {...}, answers[id=answer_id]: {...}}
 
 ### 解答POSTする場所
 #### API IN
@@ -70,26 +70,26 @@ id がnullのとき新規作成、そうでないときidの質問編集
 id がnullのとき新規作成、そうでないときidの解答編集
 
 #### API OUT
-- {currentuser: {...}, is_successful: bool, error: string}
+- {is_successful: bool, error: string}
 
 ### マイページ
 #### API IN
 - 無
 
 #### API OUT
-- {currentuser: {...}, questions[user_id=id]: {...}, answers[user_id=id]: {...}}
+- {questions[user_id=id]: {...}, answers[user_id=id]: {...}}
 
 ### ログイン
 #### API IN
 - {name: string, pass: string}
 
 #### API OUT
-- {currentuser: {...}, is_successful: bool, error: string}
+- {is_successful: bool, error: string}
 
 ### 登録
 #### API IN
 - {name: string, pass: string}
 
 #### API OUT
-- {currentuser: {...}, is_successful: bool, error: string}
+- {is_successful: bool, error: string}
 

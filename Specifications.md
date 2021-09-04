@@ -27,7 +27,7 @@
 - {page: int}
 
 #### API OUT
-- {questions: {...}}
+- {questions: {...}, question_num_per_page: int}
 
 ページに応じた質問だけ
 

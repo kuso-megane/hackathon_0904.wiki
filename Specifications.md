@@ -62,7 +62,7 @@ id がnullのとき新規作成、そうでないときidの質問編集
 - {answer_id: int}
 
 #### API OUT
-- {question[id=question_id]: {...}, answers[id=answer_id]: {...}}
+- {question[id=question_id]: {...}, answer[id=answer_id]: {...}}
 
 ### 解答POSTする場所
 #### API IN

@@ -36,7 +36,7 @@
 - {question_id: int}
 
 #### API OUT
-- {questions[id=question_id]: {...}, answers[question_id=question_id]: {...}}
+- {question[id=question_id]: {...}, answers[question_id=question_id]: {...}}
 
 answersがない場合は空のリスト
 
@@ -45,7 +45,7 @@ answersがない場合は空のリスト
 - {question_id: int}
 
 #### API OUT
-- {questions[id=question_id]: {...}, is_answered: bool}
+- {question[id=question_id]: {...}, is_answered: bool}
 
 ### 質問POSTする場所
 #### API IN
@@ -61,7 +61,7 @@ id がnullのとき新規作成、そうでないときidの質問編集
 - {answer_id: int}
 
 #### API OUT
-- {questions[id=question_id]: {...}, answers[id=answer_id]: {...}}
+- {question[id=question_id]: {...}, answers[id=answer_id]: {...}}
 
 ### 解答POSTする場所
 #### API IN

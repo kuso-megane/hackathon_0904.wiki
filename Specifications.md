@@ -66,7 +66,7 @@ answersがない場合は空のリスト
 
 ### 解答POSTする場所
 #### API IN
-- {answers: {...}}
+- {answer: {...}}
 - created_at, modified_at, is_deletedはいらない
 - id がnullのとき新規作成、そうでないときidの解答編集
 

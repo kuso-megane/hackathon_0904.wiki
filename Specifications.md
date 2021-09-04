@@ -67,7 +67,7 @@ id がnullのとき新規作成、そうでないときidの質問編集
 ### 解答POSTする場所
 #### API IN
 - {answers: {...}}
-- - question_id, created_at, modified_at, is_deletedはいらない
+- - created_at, modified_at, is_deletedはいらない
 
 id がnullのとき新規作成、そうでないときidの解答編集
 

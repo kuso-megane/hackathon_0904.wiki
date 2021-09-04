@@ -27,7 +27,7 @@
 - {page: int}
 
 #### API OUT
-- {questions: {...}, question_num_per_page: int}
+- {questions: {...}, question_num_per_page: int, questions_sj}
 
 ページに応じた質問だけ
 
@@ -50,8 +50,9 @@ answersがない場合は空のリスト
 ### 質問POSTする場所
 #### API IN
 - {question: {...}}
-
+- - created_at, modified_at, is_deletedはいらない
 id がnullのとき新規作成、そうでないときidの質問編集
+
 
 #### API OUT
 - {is_successful: bool, error: string}
@@ -66,6 +67,7 @@ id がnullのとき新規作成、そうでないときidの質問編集
 ### 解答POSTする場所
 #### API IN
 - {answers: {...}}
+- - created_at, modified_at, is_deletedはいらない
 
 id がnullのとき新規作成、そうでないときidの解答編集
 

@@ -9,8 +9,8 @@
     - ./answers/:id/edit 解答編集
     - ./answers/post 解答作成時にPOSTを投げる場所
   - ./mypage マイページ
-  - ./login ログイン
-  - ./signup 登録
+  - ~~./login ログイン~~ Auth0を使用
+  - ~~./signup 登録~~ Auth0を使用
 
 ## DB
 - [users] id, name, pass(hash)
@@ -78,18 +78,3 @@ id がnullのとき新規作成、そうでないときidの解答編集
 
 #### API OUT
 - {questions[user_id=id]: {...}, answers[user_id=id]: {...}}
-
-### ログイン
-#### API IN
-- {name: string, pass: string}
-
-#### API OUT
-- {is_successful: bool, error: string}
-
-### 登録
-#### API IN
-- {name: string, pass: string}
-
-#### API OUT
-- {is_successful: bool, error: string}
-

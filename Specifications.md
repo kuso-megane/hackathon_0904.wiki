@@ -2,7 +2,7 @@
 - ./ トップページ
   - ./questions/page/:xx 質問一覧
     - ./questions/:id 質問詳細 (解答作成もここから)
-    - ./questions/:id/edit 質問編集
+   - ./questions/:id/edit 質問編集
     - ./questions/create 質問作成 (Login)
     - ./questions/post 質問作成・編集時にPOSTを投げる場所
   - ./answers 解答
@@ -50,7 +50,7 @@ answersがない場合は空のリスト
 ### 質問POSTする場所
 #### API IN
 - {question: {...}}
-- - created_at, modified_at, is_deletedはいらない
+ - created_at, modified_at, is_deletedはいらない
 id がnullのとき新規作成、そうでないときidの質問編集
 
 
@@ -67,7 +67,7 @@ id がnullのとき新規作成、そうでないときidの質問編集
 ### 解答POSTする場所
 #### API IN
 - {answers: {...}}
-- - created_at, modified_at, is_deletedはいらない
+ - created_at, modified_at, is_deletedはいらない
 
 id がnullのとき新規作成、そうでないときidの解答編集
 

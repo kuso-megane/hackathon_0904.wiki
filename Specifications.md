@@ -75,8 +75,7 @@ answersがない場合は空のリスト
 
 ### マイページ
 #### API IN
-- 無
-- user_idくるかも？
+- {"name": string}
 
 #### API OUT
 - {questions[user_id=id]: {...}, answers[user_id=id]: {...}}
